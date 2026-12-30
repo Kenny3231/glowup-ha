@@ -34,23 +34,12 @@
   },
   "entity": {
     "binary_sensor": {"online": {"name": "Online"}},
-    "sensor": {"version": {"name": "Version"}},
-    "select": {
-      "layout": {
-        "name": "Layout",
-        "state": {"epure": "Minimal", "widgets": "Widgets", "aura": "Aura"}
-      },
-      "wallpaper": {"name": "Wallpaper"}
-    }
+    "sensor": {"version": {"name": "Version"}}
   },
   "services": {
-    "set_widget": {"name": "Set widget", "description": "Push content to a widget on the TV."},
-    "clear_widget": {"name": "Clear widget", "description": "Remove a widget's pushed content."},
-    "patch_config": {"name": "Patch config", "description": "Apply a JSON Merge Patch to the TV config."},
-    "set_layout": {"name": "Set layout", "description": "Switch the home layout."},
-    "toast": {"name": "Show message", "description": "Show a short message on the TV."},
+    "toast": {"name": "Show message", "description": "Show a notification on the TV home screen."},
     "launch_app": {"name": "Launch app", "description": "Launch an app (the TV must be on the home screen)."},
     "go_home": {"name": "Go home", "description": "Bring the TV back to the home screen."},
-    "get_data": {"name": "Get data", "description": "Read the TV info, config, pushed state, launchable apps and wallpapers."}
+    "get_data": {"name": "Get data", "description": "Read the TV info and launchable apps."}
   }
 }

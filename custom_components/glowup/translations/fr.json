@@ -34,23 +34,12 @@
   },
   "entity": {
     "binary_sensor": {"online": {"name": "En ligne"}},
-    "sensor": {"version": {"name": "Version"}},
-    "select": {
-      "layout": {
-        "name": "Mise en page",
-        "state": {"epure": "Épuré", "widgets": "Widgets", "aura": "Aura"}
-      },
-      "wallpaper": {"name": "Fond"}
-    }
+    "sensor": {"version": {"name": "Version"}}
   },
   "services": {
-    "set_widget": {"name": "Définir un widget", "description": "Pousse du contenu dans un widget de la TV."},
-    "clear_widget": {"name": "Effacer un widget", "description": "Retire le contenu poussé d'un widget."},
-    "patch_config": {"name": "Modifier la config", "description": "Applique un JSON Merge Patch à la config de la TV."},
-    "set_layout": {"name": "Changer la mise en page", "description": "Change la mise en page de l'accueil."},
-    "toast": {"name": "Afficher un message", "description": "Affiche un court message sur la TV."},
+    "toast": {"name": "Afficher un message", "description": "Affiche une notification sur l'écran d'accueil de la TV."},
     "launch_app": {"name": "Lancer une app", "description": "Lance une app (la TV doit être sur l'accueil)."},
     "go_home": {"name": "Retour à l'accueil", "description": "Ramène la TV sur l'écran d'accueil."},
-    "get_data": {"name": "Lire les données", "description": "Lit les infos, la config, l'état poussé, les apps lançables et les fonds de la TV."}
+    "get_data": {"name": "Lire les données", "description": "Lit les infos et les apps lançables de la TV."}
   }
 }

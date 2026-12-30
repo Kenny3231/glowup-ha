@@ -34,68 +34,16 @@
   },
   "entity": {
     "binary_sensor": {"online": {"name": "Online"}},
-    "sensor": {"version": {"name": "Version"}},
-    "select": {
-      "layout": {
-        "name": "Layout",
-        "state": {"epure": "Minimal", "widgets": "Widgets", "aura": "Aura"}
-      },
-      "wallpaper": {"name": "Wallpaper"}
-    }
+    "sensor": {"version": {"name": "Version"}}
   },
   "services": {
-    "set_widget": {
-      "name": "Set widget",
-      "description": "Push content to a widget on the TV.",
-      "fields": {
-        "widget": {"name": "Widget", "description": "Widget id."},
-        "ttl": {"name": "TTL", "description": "Seconds before it expires (0 = never)."},
-        "text": {"name": "Text", "description": "Chip text."},
-        "icon": {"name": "Icon", "description": "Icon, for example mdi:bell."},
-        "color": {"name": "Color", "description": "Chip color."},
-        "value": {"name": "Value", "description": "Stat or progress value."},
-        "unit": {"name": "Unit", "description": "Stat unit."},
-        "label": {"name": "Label", "description": "Stat or progress label."},
-        "secondary": {"name": "Secondary", "description": "Secondary text."},
-        "detail": {"name": "Detail", "description": "Second line of a progress widget (Aura)."},
-        "trend": {"name": "Trend", "description": "up, down or flat."},
-        "items": {"name": "Items", "description": "List items (text, secondary, icon)."},
-        "caption": {"name": "Caption", "description": "Image caption."},
-        "camera_entity": {"name": "Camera", "description": "Camera whose snapshot becomes the image."},
-        "device_id": {"name": "TV", "description": "TV(s) to target; all by default."}
-      }
-    },
-    "clear_widget": {
-      "name": "Clear widget",
-      "description": "Remove a widget's pushed content.",
-      "fields": {
-        "widget": {"name": "Widget", "description": "Widget id."},
-        "device_id": {"name": "TV", "description": "TV(s) to target; all by default."}
-      }
-    },
-    "patch_config": {
-      "name": "Patch config",
-      "description": "Apply a JSON Merge Patch to the TV config.",
-      "fields": {
-        "patch": {"name": "Patch", "description": "The patch."},
-        "device_id": {"name": "TV", "description": "TV(s) to target; all by default."}
-      }
-    },
-    "set_layout": {
-      "name": "Set layout",
-      "description": "Switch the home layout.",
-      "fields": {
-        "layout": {"name": "Layout", "description": "epure or widgets."},
-        "device_id": {"name": "TV", "description": "TV(s) to target; all by default."}
-      }
-    },
     "toast": {
       "name": "Show message",
-      "description": "Show a short message on the TV.",
+      "description": "Show a notification on the TV home screen.",
       "fields": {
         "text": {"name": "Text", "description": "Message."},
         "icon": {"name": "Icon", "description": "Icon, for example mdi:bell."},
-        "seconds": {"name": "Seconds", "description": "Duration, 1 to 30."},
+        "seconds": {"name": "Seconds", "description": "Duration, 1 to 30 (0 = until closed)."},
         "device_id": {"name": "TV", "description": "TV(s) to target; all by default."}
       }
     },
@@ -114,7 +62,7 @@
     },
     "get_data": {
       "name": "Get data",
-      "description": "Read the TV info, config, pushed state, launchable apps and wallpapers.",
+      "description": "Read the TV info and launchable apps.",
       "fields": {"device_id": {"name": "TV", "description": "TV(s) to target; all by default."}}
     }
   }
